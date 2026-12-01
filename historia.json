@@ -3446,6 +3446,17 @@
         "tasaPARALELO": 1077.138256,
         "fecha_actualizacion": "2026-11-30T04:23:00.755Z"
       }
+    },
+    "diciembre": {
+      "1": {
+        "tasaUSD": 930.003,
+        "tasaEUR": 1.012,
+        "tasaYUAN": 139.816,
+        "tasaLIRA": 18.304,
+        "tasaRUBLO": 11.294,
+        "tasaPARALELO": 1058.943282,
+        "fecha_actualizacion": "2026-12-01T11:58:38.782Z"
+      }
     }
   }
 }
